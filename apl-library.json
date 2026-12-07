@@ -2,7 +2,7 @@
   "name": "apache_ranger",
   "package": "apache-ranger",
   "version": "1.0.0",
-  "title": "مكتبة apache_ranger — مكتبة apache_ranger للغة APL للغة APL",
+  "title": "مكتبة apache_ranger للغة APL",
   "description": "مكتبة apache_ranger للغة APL. كلمات عربية للغة APL تلف حزمة apache_ranger.",
   "entry": "apache_ranger_funcs.py",
   "license": "PSF-2.0",
